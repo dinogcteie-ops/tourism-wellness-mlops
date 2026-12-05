@@ -1,0 +1,27 @@
+{
+  "model": "XGBClassifier (scikit-learn pipeline)",
+  "best_params": {
+    "colsample_bytree": 0.6,
+    "learning_rate": 0.1,
+    "max_depth": 7,
+    "n_estimators": 200,
+    "reg_lambda": 1
+  },
+  "classification_threshold": 0.5,
+  "metrics": {
+    "cv_best_f1": 0.7788,
+    "train_accuracy": 1.0,
+    "train_precision": 1.0,
+    "train_recall": 1.0,
+    "train_f1": 1.0,
+    "train_roc_auc": 1.0,
+    "test_accuracy": 0.9278,
+    "test_precision": 0.854,
+    "test_recall": 0.7548,
+    "test_f1": 0.8014,
+    "test_roc_auc": 0.9519
+  },
+  "mlflow_run_id": "03e12a2007c94cc7bd093498eed77227",
+  "trained_at_utc": "2026-12-05 05:31:56",
+  "git_commit": "36a01c3684bfb2a57dd1a239df092d35d499a56e"
+}
